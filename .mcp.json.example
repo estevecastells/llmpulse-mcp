@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "llm-pulse": {
+      "url": "https://llmpulse.ai/api/v1/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_LLMPULSE_API_KEY"
+      }
+    }
+  }
+}
